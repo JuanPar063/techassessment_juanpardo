@@ -1,8 +1,8 @@
 # Proceso de Desarrollo con IA — Surfer Grill Booking
 
 **Proyecto:** Sistema de Reservas Surfer Grill  
-**Desarrollador:** Isaías Sánchez (Antigravity AI)  
-**Herramienta IA:** Claude Code (claude-sonnet-4-6)
+**Desarrollador:** Juan Pardo  
+**Herramienta IA:** Claude Code (claude-sonnet-4-6 - Opus-4-7)
 
 ---
 

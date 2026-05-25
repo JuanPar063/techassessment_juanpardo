@@ -3,7 +3,7 @@
 Sistema de gestión de reservas para el restaurante Surfer Grill, Pradomar, Puerto Colombia.
 
 **Proyecto:** Ejercicio técnico Ballast Lane  
-**Desarrollador:** Isaías Sánchez (Antigravity AI / FourG Solutions)
+**Desarrollador:** Juan Pardo
 
 ---
 
